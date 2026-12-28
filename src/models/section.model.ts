@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const sectionSchema: Schema = new Schema(
+const sectionSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -25,4 +25,4 @@ const sectionSchema: Schema = new Schema(
   }
 );
 
-export const Section: Model<any> = model('Section', sectionSchema);
+export const Section = model('Section', sectionSchema);

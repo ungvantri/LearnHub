@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const reviewSchema: Schema = new Schema(
+const reviewSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -31,4 +31,4 @@ const reviewSchema: Schema = new Schema(
 
 reviewSchema.index({ course: 1, student: 1 }, { unique: true });
 
-export const Review: Model<any> = model('Review', reviewSchema);
+export const Review = model('Review', reviewSchema);

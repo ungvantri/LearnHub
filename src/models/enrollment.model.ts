@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const enrollmentSchema: Schema = new Schema(
+const enrollmentSchema = new Schema(
   {
     student: {
       type: Schema.Types.ObjectId,
@@ -48,4 +48,4 @@ const enrollmentSchema: Schema = new Schema(
 
 enrollmentSchema.index({ student: 1, course: 1 }, { unique: true });
 
-export const Enrollment: Model<any> = model('Enrollment', enrollmentSchema);
+export const Enrollment = model('Enrollment', enrollmentSchema);

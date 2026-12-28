@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const courseSchema: Schema = new Schema(
+const courseSchema = new Schema(
   {
     title: {
       type: String,
@@ -102,4 +102,4 @@ const courseSchema: Schema = new Schema(
   }
 );
 
-export const Course: Model<any> = model('Course', courseSchema);
+export const Course = model('Course', courseSchema);

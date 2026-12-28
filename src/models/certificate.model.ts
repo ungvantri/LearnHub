@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const certificateSchema: Schema = new Schema(
+const certificateSchema = new Schema(
   {
     certificateCode: {
       type: String,
@@ -41,4 +41,4 @@ const certificateSchema: Schema = new Schema(
 
 certificateSchema.index({ student: 1, course: 1 }, { unique: true });
 
-export const Certificate: Model<any> = model('Certificate', certificateSchema);
+export const Certificate = model('Certificate', certificateSchema);

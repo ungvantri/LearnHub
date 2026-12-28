@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const notificationSchema: Schema = new Schema(
+const notificationSchema = new Schema(
   {
     recipient: {
       type: Schema.Types.ObjectId,
@@ -41,4 +41,4 @@ const notificationSchema: Schema = new Schema(
   }
 );
 
-export const Notification: Model<any> = model('Notification', notificationSchema);
+export const Notification = model('Notification', notificationSchema);

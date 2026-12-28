@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const categorySchema: Schema = new Schema(
+const categorySchema = new Schema(
   {
     name: {
       type: String,
@@ -31,4 +31,4 @@ const categorySchema: Schema = new Schema(
   }
 );
 
-export const Category: Model<any> = model('Category', categorySchema);
+export const Category = model('Category', categorySchema);

@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const assignmentSchema: Schema = new Schema(
+const assignmentSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -49,4 +49,4 @@ const assignmentSchema: Schema = new Schema(
   }
 );
 
-export const Assignment: Model<any> = model('Assignment', assignmentSchema);
+export const Assignment = model('Assignment', assignmentSchema);

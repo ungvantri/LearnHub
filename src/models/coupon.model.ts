@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const couponSchema: Schema = new Schema(
+const couponSchema = new Schema(
   {
     code: {
       type: String,
@@ -59,4 +59,4 @@ const couponSchema: Schema = new Schema(
   }
 );
 
-export const Coupon: Model<any> = model('Coupon', couponSchema);
+export const Coupon = model('Coupon', couponSchema);

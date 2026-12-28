@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const quizAnswerSchema: Schema = new Schema(
+const quizAnswerSchema = new Schema(
   {
     questionId: {
       type: Schema.Types.ObjectId,
@@ -23,7 +23,7 @@ const quizAnswerSchema: Schema = new Schema(
   { _id: false }
 );
 
-const quizAttemptSchema: Schema = new Schema(
+const quizAttemptSchema = new Schema(
   {
     quiz: {
       type: Schema.Types.ObjectId,
@@ -82,4 +82,4 @@ const quizAttemptSchema: Schema = new Schema(
   }
 );
 
-export const QuizAttempt: Model<any> = model('QuizAttempt', quizAttemptSchema);
+export const QuizAttempt = model('QuizAttempt', quizAttemptSchema);

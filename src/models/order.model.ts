@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const orderItemSchema: Schema = new Schema(
+const orderItemSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -21,7 +21,7 @@ const orderItemSchema: Schema = new Schema(
   { _id: false }
 );
 
-const orderSchema: Schema = new Schema(
+const orderSchema = new Schema(
   {
     orderCode: {
       type: String,
@@ -90,4 +90,4 @@ const orderSchema: Schema = new Schema(
   }
 );
 
-export const Order: Model<any> = model('Order', orderSchema);
+export const Order = model('Order', orderSchema);

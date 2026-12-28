@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const discussionReplySchema: Schema = new Schema({
+const discussionReplySchema = new Schema({
   author: {
     type: Schema.Types.ObjectId,
     ref: 'User',
@@ -22,7 +22,7 @@ const discussionReplySchema: Schema = new Schema({
   },
 });
 
-const discussionSchema: Schema = new Schema(
+const discussionSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -71,4 +71,4 @@ const discussionSchema: Schema = new Schema(
   }
 );
 
-export const Discussion: Model<any> = model('Discussion', discussionSchema);
+export const Discussion = model('Discussion', discussionSchema);

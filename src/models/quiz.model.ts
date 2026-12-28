@@ -1,6 +1,6 @@
-import { Schema, model, type Model } from 'mongoose';
+import { Schema, model } from 'mongoose';
 
-const quizOptionSchema: Schema = new Schema(
+const quizOptionSchema = new Schema(
   {
     text: {
       type: String,
@@ -16,7 +16,7 @@ const quizOptionSchema: Schema = new Schema(
   { _id: false }
 );
 
-const quizQuestionSchema: Schema = new Schema({
+const quizQuestionSchema = new Schema({
   questionText: {
     type: String,
     required: [true, 'Question text is required'],
@@ -45,7 +45,7 @@ const quizQuestionSchema: Schema = new Schema({
   },
 });
 
-const quizSchema: Schema = new Schema(
+const quizSchema = new Schema(
   {
     course: {
       type: Schema.Types.ObjectId,
@@ -97,4 +97,4 @@ const quizSchema: Schema = new Schema(
   }
 );
 
-export const Quiz: Model<any> = model('Quiz', quizSchema);
+export const Quiz = model('Quiz', quizSchema);
