@@ -1,5 +1,10 @@
 import 'dotenv/config';
 import {app} from './app'
+import { connectDB } from './config/db';
 
-const port: number = Number(process.env.PORT)
-app.listen(port)
+const startServer = async (): Promise<void> => {
+  await connectDB();
+  app.listen(Number(process.env.PORT))
+};
+
+startServer();
